@@ -1,2 +1,4 @@
 Welcome to the neo_simulation wiki!
-# ROS Simulation for neobotix mobile robots
+
+# ROS Simulation Packages for Neobotix Robots
+
